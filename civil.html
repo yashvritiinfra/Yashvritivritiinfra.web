@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Civil Work Enquiry Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .required-label::after {
+      content: " *";
+      color: red;
+    }
+    #charCounter {
+      text-align: right;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="dynamic-header"></div>
+<section class="services">
+  <h2 class="section-title">Civil Work Enquiry Form</h2>
+
+  <form id="civilForm" onsubmit="return validateCivilForm(event)" enctype="multipart/form-data" style="max-width: 800px; margin: auto;">
+    <h3 class="form-subtitle">Personal Information</h3>
+
+    <input type="text" id="organization" placeholder="Organization Name" />
+
+    <input type="text" id="fullName" placeholder="Full Name*" />
+    <span class="error-star" id="fullNameStar"></span>
+
+    <input type="text" id="mobile" placeholder="Mobile Number*" />
+    <span class="error-star" id="mobileStar"></span>
+
+    <input type="email" id="email" placeholder="Email Address*" />
+    <span class="error-star" id="emailStar"></span>
+
+    <input type="text" id="state" placeholder="State*" />
+    <span class="error-star" id="stateStar"></span>
+
+    <input type="text" id="city" placeholder="City*" />
+    <span class="error-star" id="cityStar"></span>
+
+    <input type="text" id="pincode" placeholder="Pincode*" />
+    <span class="error-star" id="pincodeStar"></span>
+
+    <h3 class="form-subtitle">Work Information</h3>
+
+    <select id="workType">
+      <option value="">Select Type of Work*</option>
+      <option>Road Construction</option>
+      <option>Boundary Wall</option>
+      <option>Warehouse / Industrial Shed</option>
+      <option>Earthwork & Excavation</option>
+      <option>Other</option>
+    </select>
+    <span class="error-star" id="workTypeStar"></span>
+
+    <input type="text" id="budget" placeholder="Estimated Budget (₹)*" />
+    <span class="error-star" id="budgetStar"></span>
+
+    <label>Expected Start Date*</label>
+    <input type="date" id="startDate" />
+    <span class="error-star" id="startDateStar"></span>
+
+    <label>Expected Completion Date*</label>
+    <input type="date" id="endDate" />
+    <span class="error-star" id="endDateStar"></span>
+
+    <select id="projectType">
+      <option value="">Project Category*</option>
+      <option>Private</option>
+      <option>Government</option>
+    </select>
+    <span class="error-star" id="projectTypeStar"></span>
+    <label for="message">Describtion (if no file attached) </label>
+<textarea id="message" maxlength="500" rows="5" 
+  oninput="limitCharacters(this, 500, 'charCounter')"></textarea>
+<div id="charCounter" style="text-align:right; font-size:12px; color:#555;">Characters: 0 / 500</div>
+
+
+    <button type="submit" class="cta-button">Submit Enquiry</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

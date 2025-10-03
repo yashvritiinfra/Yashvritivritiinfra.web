@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yashvriti Infrastructure — Official Site</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Meta -->
+  <meta name="description" content="We construct, connect, and empower with excellence across civil, electrical, fabrication, and logistics." />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- ✅ Dynamic Header (loaded by script.js) -->
+  <div id="dynamic-header"></div>
+
+  <!-- ✅ Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Building India's Future</h1>
+        <p>We construct, connect, and empower with excellence.</p>
+        <!-- Safe trigger: if openPopup() exists it will run, otherwise it just works as a link -->
+        <a href="contact.html" class="cta-button" onclick="window.openPopup && openPopup(); return false;">Get a Quote</a>
+        <div id="popup-container"></div>
+      </div>
+      <div class="hero-image">
+        <img src="hero-image.png" alt="Construction illustration showing teamwork at a project site" />
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- ✅ Vendor Registration — Dark Hero -->
+  <section class="vendor-hero-dark">
+    <div class="vh-container">
+      <h1 class="vh-title">Vendor Registration</h1>
+      <p class="vh-sub">A network of smart partners.</p>
+
+      <div class="vh-actions">
+        <a href="vender.html" class="vh-btn vh-btn-primary">Register now</a>
+        <a href="contact.html" class="vh-btn vh-btn-ghost">Talk to us</a>
+      </div>
+
+      <!-- Slim glow line directly under buttons -->
+      <div class="vh-glow">
+        <span class="vh-glow-line"></span>
+      </div>
+
+      <p class="vh-caption">
+        Built for <span>trusted vendors</span>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ✅ Services Section -->
+  <section class="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services-carousel">
+      <a href="civil.html" class="service-card">
+        <img src="civil.png" alt="Civil Construction icon" />
+        <h3>Civil Construction</h3>
+        <p>We deliver strong, scalable infrastructure projects.</p>
+      </a>
+
+      <!-- ⚠️ Correct case to match your actual file: Electrical.html -->
+      <a href="Electrical.html" class="service-card">
+        <img src="electrical.png" alt="Electrical Contracting icon" />
+        <h3>Electrical Contracting</h3>
+        <p>Reliable and certified electrical solutions.</p>
+      </a>
+
+      <a href="fabrication.html" class="service-card">
+        <img src="fabrication.png" alt="Fabrication & Structure icon" />
+        <h3>Fabrication & Structure</h3>
+        <p>Custom metal fabrication and structural works.</p>
+      </a>
+
+      <a href="logistics.html" class="service-card">
+        <img src="logistics.png" alt="Logistics & Warehousing icon" />
+        <h3>Logistics & Warehousing</h3>
+        <p>Reliable logistics support, warehousing, and transport management.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ✅ Tenders Banner -->
+<div class="tender-banner">
+  <div class="banner-content">
+    <span class="banner-eyebrow">LIVE • FAST • RELIABLE</span>
+    <h2>Government Tenders</h2>
+    <p>Access live tenders, bids, and contracts in one click — built for speed, clarity & action.</p>
+
+    <div class="banner-actions">
+      <a href="tenders.html" class="banner-button">View Tenders</a>
+      <a href="contact.html" class="banner-button ghost">Talk to Us</a>
+    </div>
+
+    <!-- unique micro-details -->
+    <div class="banner-stats">
+      <span class="stat-pill">⏱ Updated hourly</span>
+      <span class="stat-pill">🗂 Works • Goods • Services</span>
+      <span class="stat-pill">🔎 IREPS • DFCCIL • RVNL</span>
+    </div>
+
+    <!-- optional ticker -->
+    <div class="banner-ticker">
+      <div class="track">
+        <span class="item">Railway Works • Bridges • OHE</span>
+        <span class="item">Sheds • Boundary Wall • Substations</span>
+        <span class="item">Signalling • E&M • PWay</span>
+        <span class="item">Roads • Warehousing • Logistics</span>
+        <!-- duplicate sequence for seamless loop -->
+        <span class="item">Railway Works • Bridges • OHE</span>
+        <span class="item">Sheds • Boundary Wall • Substations</span>
+        <span class="item">Signalling • E&M • PWay</span>
+        <span class="item">Roads • Warehousing • Logistics</span>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- ✅ Scripts -->
+  <script src="script.js" defer></script>
+  <noscript>This site works best with JavaScript enabled.</noscript>
+</body>
+<!-- Preloaded Popup -->
+<div id="quote-popup" class="popup-overlay" style="display:none;">
+  <div class="popup-box">
+    <h2>Request a Quote</h2>
+    <form onsubmit="return validateQuoteForm(event)">
+      <input type="text" id="name" placeholder="Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="mobile" placeholder="Mobile Number" required />
+      <textarea id="message" placeholder="Describe (Max 50 words)" required oninput="limitWords(this, 50, 'wordCounter')"></textarea>
+      <div id="wordCounter" style="text-align:right; font-size:12px; color:#555;">Words: 0 / 50</div>
+      <button type="submit" class="submit-btn">Submit</button>
+      <button type="button" class="close-btn" onclick="closePopup()">Close</button>
+    </form>
+  </div>
+</div>
+<!-- Global Loading Spinner -->
+<div id="loader" class="loader-overlay" style="display:none;">
+  <div class="loader"></div>
+</div>
+
+</html>

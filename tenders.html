@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tender Information | Yashvriti Infrastructure</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tenders.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Dynamic header -->
+  <div id="dynamic-header"></div>
+
+  <section class="services">
+    <h2 class="section-title">Browse Indian Railway Tender</h2>
+    <!-- 📜 Tender Info Note -->
+<div id="tender-note">
+  <p>📩 <strong>Note:</strong> After submitting this form, we will mail you the tender information within a few hours.</p>
+  <p>💡 If you are interested, we can also share the <strong>Tender Number</strong> against a nominal value.</p>
+  <p>🤝 Additionally, we provide <strong>professional consultancy services</strong> to guide you in tender bidding and related processes.</p>
+</div>
+    <!-- Info-only form that SUBMITS to Formspree -->
+    <form id="tenderInfo" class="tender-form" method="POST" action="https://formspree.io/f/mrbldovj" autocomplete="off">
+      <input type="hidden" name="_subject" value="New Tender Information Submission" />
+      <input type="hidden" name="_template" value="table" />
+
+      <!-- Applicant Information -->
+      <fieldset class="tf-box">
+        <legend>Applicant Information</legend>
+        <div class="tf-grid">
+          <label class="tf-col-2">
+            <span>Organization Name</span>
+            <input type="text" name="applicant_org" placeholder="Enter your organization name" required />
+          </label>
+
+          <label>
+            <span>Mobile Number</span>
+            <input type="text" name="applicant_mobile" placeholder="10-digit mobile" pattern="[0-9]{10}" required />
+          </label>
+
+          <label>
+            <span>Email Address</span>
+            <input type="email" name="applicant_email" placeholder="Enter your email" required />
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Search Criteria -->
+      <fieldset class="tf-box">
+        <legend>Search Criteria</legend>
+        <div class="tf-grid">
+          <label>
+            <span>Field</span>
+            <select id="sc-field" name="field">
+              <option>Name Of Work</option>
+              <option>Tender Number</option>
+              <option>Tender Title</option>
+              <option>Item Description</option>
+              <option>PLNO</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Operator</span>
+            <select id="sc-operator" name="operator">
+              <option>Containing</option>
+              <option>Starting With</option>
+              <option>Exact</option>
+            </select>
+          </label>
+
+          <label class="tf-col-2">
+            <span>Search Text</span>
+            <input id="sc-query" name="query" type="text" placeholder="Type of work" />
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Where to Search -->
+      <fieldset class="tf-box">
+        <legend>Where to Search</legend>
+        <div class="tf-grid">
+          <label>
+            <span>Organization</span>
+            <select id="org" name="organization">
+              <option>Indian Railway</option>
+              <option>DFCCIL</option>
+              <option>RVNL</option>
+              <option>IRCON</option>
+              <option>KRCL</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Work Area</span>
+            <select id="work-area" name="work_area">
+              <option value="Works" selected>Works</option>
+              <option value="Services">Services</option>
+              <option value="Goods">Goods</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Department</span>
+            <select id="department" name="department">
+              <option>Mechanical</option>
+              <option>Engineering</option>
+              <option>Electrical</option>
+              <option>S&T</option>
+              <option>Medical</option>
+            </select>
+          </label>
+
+          <label class="tf-col-2">
+            <span>Railway / PU</span>
+            <select id="railway" name="railway_pu">
+              <option value="">--Select--</option>
+              <option>Central Railway</option>
+              <option>Western Railway</option>
+              <option>West Central Railway</option>
+              <option>North Central Railway</option>
+              <option>South Eastern Railway</option>
+              <option>East Central Railway</option>
+              <option>South Central Railway</option>
+              <option>Northern Railway</option>
+              <option>Eastern Railway</option>
+              <option>SECR</option>
+              <option>NWR</option>
+              <option>NER</option>
+              <option>SR</option>
+              <option>SWR</option>
+              <option>WR</option>
+              <option>CRWS / CLW / DLW / ICF</option>
+            </select>
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Location -->
+      <fieldset class="tf-box">
+        <legend>Location</legend>
+        <div class="tf-grid">
+          <label class="tf-col-2">
+            <span>Location (free text)</span>
+            <input type="text" id="location" name="location" placeholder="e.g. Bhopal, Madhya Pradesh or 2 more locations" />
+          </label>
+
+          <label>
+            <span>PIN Code (optional)</span>
+            <input type="text" id="loc-pincode" name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="e.g., 462022" />
+          </label>
+
+          <label>
+            <span>Radius (km)</span>
+            <select id="loc-radius" name="radius_km">
+              <option value="">Select</option>
+              <option>0</option>
+              <option>5</option>
+              <option>10</option>
+              <option>25</option>
+              <option>50</option>
+              <option>100</option>
+            </select>
+          </label>
+        </div>
+        <p class="tf-hint">Just type the place in any format (City/Village, District, State). Optionally add a PIN and radius.</p>
+      </fieldset>
+
+      <!-- Submit -->
+      <div class="tf-actions">
+        <button class="cta-button" id="submitInfo" type="submit">Submit</button>
+        <button class="cta-button tf-reset" id="clearAll" type="reset">Clear</button>
+      </div>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="tenders.js"></script>
+</body>
+</html>

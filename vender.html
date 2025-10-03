@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vendor Registration | Yashvriti Infrastructure</title>
+  <link rel="stylesheet" href="style.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- ✅ Dynamic Header -->
+  <div id="dynamic-header"></div>
+
+  <section class="services">
+    <h2 class="section-title">Vendor / Supplier Registration</h2>
+    <div class="note" style="background:#fffbea; border-left:6px solid #ffd54f; padding:12px 14px; border-radius:8px; margin-bottom:18px; font-size:14px;">
+      <strong>Note:</strong> If you do not have details for any field, please write <strong>N/A</strong>.
+    </div>
+
+    <form id="vendorForm" action="https://formspree.io/f/mblkezaa" method="POST" enctype="multipart/form-data">
+
+      <!-- Company Details -->
+      <h3 class="form-subtitle">Company Details</h3>
+      <input type="text" name="company_name" placeholder="Company / Firm Name*" required />
+      <select name="entity_type" required>
+        <option value="">Type of Entity*</option>
+        <option>Proprietorship</option>
+        <option>Partnership</option>
+        <option>LLP</option>
+        <option>Private Limited</option>
+        <option>Limited</option>
+        <option>Other</option>
+      </select>
+      <input type="text" name="address" placeholder="Registered Address*" required />
+      <input type="text" name="city" placeholder="City*" required />
+      <input type="text" name="state" placeholder="State*" required />
+      <input type="text" name="pincode" placeholder="Pincode (6 digits)" pattern="[0-9]{6}" required />
+      <input type="url" name="website" placeholder="Website (if any)" />
+      <input type="number" name="year_established" placeholder="Year of Establishment*" required />
+
+      <!-- Contact Person -->
+      <h3 class="form-subtitle">Contact Person</h3>
+      <input type="text" name="contact_name" placeholder="Full Name*" required />
+      <input type="text" name="designation" placeholder="Designation*" required />
+      <input type="email" name="contact_email" placeholder="Email*" required />
+      <input type="text" name="contact_mobile" placeholder="Mobile Number*" pattern="[0-9]{10}" required />
+
+      <!-- Registration Details -->
+      <h3 class="form-subtitle">Registration & Licenses</h3>
+      <input type="text" name="gst" placeholder="GST Number*" required />
+      <input type="text" name="pan" placeholder="PAN Number*" required />
+      <input type="text" name="msme" placeholder="MSME / Udyam Registration No." />
+      <input type="text" name="cin" placeholder="CIN (if any)" />
+      <input type="text" name="other_reg" placeholder="Other Registration (if any)" />
+
+      <!-- Work Information -->
+      <h3 class="form-subtitle">Work Information</h3>
+      <select name="work_category" required>
+        <option value="">Select Work Category*</option>
+        <option>Civil</option>
+        <option>Electrical</option>
+        <option>Fabrication</option>
+        <option>Logistics / Transport</option>
+        <option>Supplies</option>
+        <option>Other</option>
+      </select>
+
+      <button type="submit" class="cta-button">Submit Registration</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

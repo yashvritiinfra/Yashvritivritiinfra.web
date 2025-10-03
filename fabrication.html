@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabrication Work Enquiry Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+  <style>
+    .required-label::after {
+      content: " *";
+      color: red;
+    }
+    #charCounterFabrication {
+      text-align: right;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="dynamic-header"></div>
+
+  <section class="services">
+    <h2 class="section-title">Fabrication Work Enquiry Form</h2>
+
+    <form id="fabricationForm" onsubmit="return validateFabricationForm(event)" enctype="multipart/form-data" style="max-width: 800px; margin: auto;">
+      <h3 class="form-subtitle">Personal Information</h3>
+
+      <input type="text" id="fab-organization" placeholder="Organization Name" />
+
+      <input type="text" id="fab-fullName" placeholder="Full Name*" />
+      <span class="error-star" id="fab-fullNameStar"></span>
+
+      <input type="text" id="fab-mobile" placeholder="Mobile Number*" />
+      <span class="error-star" id="fab-mobileStar"></span>
+
+      <input type="email" id="fab-email" placeholder="Email Address*" />
+      <span class="error-star" id="fab-emailStar"></span>
+
+      <input type="text" id="fab-state" placeholder="State*" />
+      <span class="error-star" id="fab-stateStar"></span>
+
+      <input type="text" id="fab-city" placeholder="City*" />
+      <span class="error-star" id="fab-cityStar"></span>
+
+      <input type="text" id="fab-pincode" placeholder="Pincode*" />
+      <span class="error-star" id="fab-pincodeStar"></span>
+
+      <h3 class="form-subtitle">Work Information</h3>
+
+      <select id="fab-workType">
+        <option value="">Select Type of Work*</option>
+        <option>Steel Structure</option>
+        <option>Warehouse Shed</option>
+        <option>MS/SS Fabrication</option>
+        <option>Gate/Grill Works</option>
+        <option>Custom Metal Jobs</option>
+        <option>Other</option>
+      </select>
+      <span class="error-star" id="fab-workTypeStar"></span>
+
+      <input type="text" id="fab-budget" placeholder="Estimated Budget (₹)*" />
+      <span class="error-star" id="fab-budgetStar"></span>
+
+      <label>Expected Start Date*</label>
+      <input type="date" id="fab-startDate" />
+      <span class="error-star" id="fab-startDateStar"></span>
+
+      <label>Expected Completion Date*</label>
+      <input type="date" id="fab-endDate" />
+      <span class="error-star" id="fab-endDateStar"></span>
+
+      <select id="fab-projectType">
+        <option value="">Project Category*</option>
+        <option>Private</option>
+        <option>Government</option>
+      </select>
+      <span class="error-star" id="fab-projectTypeStar"></span>
+
+      <label for="fab-message">Description (if no file attached)</label>
+      <textarea id="fab-message" maxlength="500" rows="5"
+        oninput="limitCharacters(this, 500, 'charCounterFabrication')"></textarea>
+      <div id="charCounterFabrication">Characters: 0 / 500</div>
+
+      <button type="submit" class="cta-button">Submit Enquiry</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

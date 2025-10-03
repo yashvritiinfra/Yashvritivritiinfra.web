@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electrical Work Enquiry Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+  <style>
+    .required-label::after {
+      content: " *";
+      color: red;
+    }
+    #charCounterElectrical {
+      text-align: right;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="dynamic-header"></div>
+
+  <section class="services">
+    <h2 class="section-title">Electrical Work Enquiry Form</h2>
+
+    <form id="electricalForm" onsubmit="return validateElectricalForm(event)" enctype="multipart/form-data" style="max-width: 800px; margin: auto;">
+      <h3 class="form-subtitle">Personal Information</h3>
+
+      <input type="text" id="elec-organization" placeholder="Organization Name" />
+
+      <input type="text" id="elec-fullName" placeholder="Full Name*" />
+      <span class="error-star" id="elec-fullNameStar"></span>
+
+      <input type="text" id="elec-mobile" placeholder="Mobile Number*" />
+      <span class="error-star" id="elec-mobileStar"></span>
+
+      <input type="email" id="elec-email" placeholder="Email Address*" />
+      <span class="error-star" id="elec-emailStar"></span>
+
+      <input type="text" id="elec-state" placeholder="State*" />
+      <span class="error-star" id="elec-stateStar"></span>
+
+      <input type="text" id="elec-city" placeholder="City*" />
+      <span class="error-star" id="elec-cityStar"></span>
+
+      <input type="text" id="elec-pincode" placeholder="Pincode*" />
+      <span class="error-star" id="elec-pincodeStar"></span>
+
+      <h3 class="form-subtitle">Work Information</h3>
+
+      <select id="elec-workType">
+        <option value="">Select Type of Work*</option>
+        <option>LT/HT Cabling</option>
+        <option>Panel Installation</option>
+        <option>Transformer Work</option>
+        <option>Substation</option>
+        <option>Other</option>
+      </select>
+      <span class="error-star" id="elec-workTypeStar"></span>
+
+    
+      <input type="text" id="elec-budget" placeholder="Estimated Budget (₹)*" />
+      <span class="error-star" id="elec-budgetStar"></span>
+
+      <label>Expected Start Date*</label>
+      <input type="date" id="elec-startDate" />
+      <span class="error-star" id="elec-startDateStar"></span>
+
+      <label>Expected Completion Date*</label>
+      <input type="date" id="elec-endDate" />
+      <span class="error-star" id="elec-endDateStar"></span>
+
+      <select id="elec-projectType">
+        <option value="">Project Category*</option>
+        <option>Private</option>
+        <option>Government</option>
+      </select>
+      <span class="error-star" id="elec-projectTypeStar"></span>
+
+      <label for="elec-message">Description (if no file attached)</label>
+      <textarea id="elec-message" maxlength="500" rows="5"
+        oninput="limitCharacters(this, 500, 'charCounterElectrical')"></textarea>
+      <div id="charCounterElectrical">Characters: 0 / 500</div>
+
+      <button type="submit" class="cta-button">Submit Enquiry</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

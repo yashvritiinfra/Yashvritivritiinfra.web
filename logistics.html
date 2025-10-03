@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Logistics / Warehousing Enquiry</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* helper to show/hide sections via JS */
+    .hidden { display: none; }
+    /* optional: counter look */
+    #charCounterLogistics { font-size: 12px; text-align: right; color: #666; margin-bottom: 20px; }
+  </style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6179181540371536"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header (loaded dynamically by script.js) -->
+  <div id="dynamic-header"></div>
+
+  <section class="services">
+    <h2 class="section-title">Logistics / Warehousing Enquiry</h2>
+
+    <form id="logisticsForm" onsubmit="return validateLogisticsForm(event)" enctype="multipart/form-data">
+      <!-- Personal Information -->
+      <h3 class="form-subtitle">Personal Information</h3>
+      <input type="text"  id="log-organization" placeholder="Organization Name" />
+      <input type="text"  id="log-fullName"     placeholder="Full Name*" />
+      <input type="text"  id="log-mobile"       placeholder="Mobile Number*" />
+      <input type="email" id="log-email"        placeholder="Email Address*" />
+      <input type="text"  id="log-state"        placeholder="State*" />
+      <input type="text"  id="log-city"         placeholder="City*" />
+      <input type="text"  id="log-pincode"      placeholder="Pincode*" />
+
+      <!-- Service selection -->
+      <h3 class="form-subtitle">Service Requirements</h3>
+      <select id="log-workType">
+        <option value="">Select Service Type*</option>
+        <option value="logistics">Logistics (FTL / LTL)</option>
+        <option value="warehouse">Warehousing Only</option>
+        <option value="both">Logistics + Warehousing</option>
+        <option value="other">Customs / Freight Forwarding / Other</option>
+      </select>
+
+      <!-- Logistics-only fields -->
+      <div id="logistics-fields">
+  <h3 class="form-subtitle">Pickup Details</h3>
+  <input type="text" id="log-pickupAddress" placeholder="Pickup Address*" />
+  <input type="text" id="log-pickupCity"    placeholder="Pickup City*" />
+  <input type="text" id="log-pickupState"   placeholder="Pickup State*" />
+  <input type="text" id="log-pickupPincode" placeholder="Pickup Pincode (6 digits)*" />
+
+  <h3 class="form-subtitle">Drop Details</h3>
+  <input type="text" id="log-dropAddress" placeholder="Drop Address*" />
+  <input type="text" id="log-dropCity"    placeholder="Drop City*" />
+  <input type="text" id="log-dropState"   placeholder="Drop State*" />
+  <input type="text" id="log-dropPincode" placeholder="Drop Pincode (6 digits)*" />
+
+  <h3 class="form-subtitle">Budget & Dates</h3>
+  <input type="text" id="log-budget" placeholder="Estimated Budget (₹)*" />
+  <label>Pickup Date*</label>
+  <input type="date" id="log-startDate" />
+  <label>Expected Delivery Date*</label>
+  <input type="date" id="log-endDate" />
+
+  <h3 class="form-subtitle">Cargo Details</h3>
+  <textarea id="log-goodsDesc" placeholder="Goods Description*" rows="3"></textarea>
+
+  <select id="log-weightCategory">
+    <option value="">Select Weight Category*</option>
+    <option>Below 1 Ton</option>
+    <option>1 - 5 Ton</option>
+    <option>5 - 10 Ton</option>
+    <option>10 - 20 Ton</option>
+    <option>20+ Ton</option>
+  </select>
+
+  <input type="number" id="log-packages" placeholder="Number of Packages*" min="1" />
+
+  <select id="log-transportMode">
+    <option value="">Transport Mode*</option>
+    <option>Road</option>
+    <option>Rail</option>
+    <option>Air</option>
+    <option>Sea</option>
+  </select>
+
+  <select id="log-vehicleType">
+    <option value="">Required Vehicle Type*</option>
+    <option>Pickup Van</option>
+    <option>Mini Truck</option>
+    <option>10-Wheeler</option>
+    <option>Container</option>
+    <option>Refrigerated</option>
+    <option>Not Sure</option>
+  </select>
+</div>
+
+      <div id="warehousing-fields">
+         <h3 class="form-subtitle">Warehousing (if applicable)</h3>
+        <input type="text" id="log-warehousePlace" placeholder="Place (City/Area)*" />
+        <input type="text" id="log-warehouseState" placeholder="State*" />
+        <input type="text" id="log-warehousePincode" placeholder="Pincode (for India)*" />
+        <input type="text" id="log-warehouseDuration" placeholder="Storage Duration (e.g. 10 days, 1 month)*" />
+        <select id="log-warehouseType">
+        <option value="">Type of Facility*</option>
+        <option>General Storage</option>
+        <option>Cold Storage</option>
+        <option>Hazardous Storage</option>
+        <option>Custom Bonded</option>
+       </select> 
+     </div>
+      <!-- Insurance + Notes -->
+      <select id="log-insurance">
+        <option value="">Is Insurance Required?*</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label for="log-message">Additional Instructions (optional)</label>
+      <textarea id="log-message" maxlength="500" rows="5" oninput="limitCharacters(this, 500, 'charCounterLogistics')"></textarea>
+      <div id="charCounterLogistics">Characters: 0 / 500</div>
+
+      <button type="submit" class="cta-button">Submit Enquiry</button>
+    </form>
+  </section>
+
+  <!-- Your JS (includes conditional logic + validation) -->
+  <script src="script.js"></script>
+</body>
+</html>
